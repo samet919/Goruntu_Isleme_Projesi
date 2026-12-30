@@ -79,6 +79,11 @@ def fotograf_sec():
             messagebox.showerror("Hata", "Fotoğraf açılamadı.")
             return
         orijinal = fotograf.copy()
+        yukseklik, genislik = fotograf.shape[:2]
+        messagebox.showinfo(
+            "Fotoğraf Boyutları",
+            f"Genişlik: {genislik} piksel\nYükseklik: {yukseklik} piksel"
+        )
         parlaklik.set(0)
         kontrast.set(10)
         goster(fotograf)
